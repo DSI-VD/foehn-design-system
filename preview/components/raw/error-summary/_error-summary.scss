@@ -1,0 +1,28 @@
+// Generated from @dsivd/foehn/src/assets/styles/_molecules.error-summary.scss
+// by scripts/import-foehn-scss.js. Do not edit: change Foehn instead.
+
+/* ==========================================================================
+#ERROR-SUMMARY
+========================================================================== */
+
+.vd-error-summary {
+  border: 5px $vd-danger solid;
+  padding: $spacer;
+
+  > h1,
+  > .h1,
+  > h2,
+  > .h2,
+  > h3,
+  > .h3,
+  > h4,
+  > .h4,
+  > h5,
+  > .h5 {
+    margin-top: 0;
+  }
+
+  &:focus {
+    @include vd-focus-outline;
+  }
+}

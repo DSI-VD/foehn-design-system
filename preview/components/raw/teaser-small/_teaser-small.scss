@@ -1,0 +1,23 @@
+// Generated from @dsivd/foehn/src/assets/styles/_molecules.teaser-small.scss
+// by scripts/import-foehn-scss.js. Do not edit: change Foehn instead.
+
+@use 'sass:math';
+
+.vd-teaser-small {
+  border-bottom: 1px solid $vd-primary-dark;
+  display: block;
+  margin: $spacer 0 ($spacer * 2);
+  padding-bottom: (math.div($spacer, 2));
+
+  &:last-of-type {
+    border: none;
+  }
+}
+
+.vd-teaser-small-img {
+  max-width: 100%;
+
+  @include media-breakpoint-up(md) {
+    max-width: 40%;
+  }
+}

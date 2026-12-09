@@ -1,0 +1,29 @@
+// Generated from @dsivd/foehn/src/assets/styles/_atoms.list-boxed.scss
+// by scripts/import-foehn-scss.js. Do not edit: change Foehn instead.
+
+@use 'sass:math';
+@use 'sass:color';
+
+.vd-list-boxed {
+  li {
+    margin-bottom: $spacer;
+  }
+
+  .nav-link {
+    background: $body-bg;
+    color: $body-color;
+    display: inline;
+    padding: (math.div($spacer, 5));
+    text-decoration: none;
+    transition: background 0.2s;
+
+    &:hover,
+    &:focus {
+      background: color.adjust($link-color, $lightness: 65%);
+    }
+
+    &:active {
+      background: color.adjust($link-color, $lightness: 55%);
+    }
+  }
+}

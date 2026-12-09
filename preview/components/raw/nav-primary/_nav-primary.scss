@@ -1,0 +1,60 @@
+// Generated from @dsivd/foehn/src/assets/styles/_molecules.nav-primary.scss
+// by scripts/import-foehn-scss.js. Do not edit: change Foehn instead.
+
+@use "sass:math";
+
+.vd-nav-empty__button {
+  @include media-breakpoint-up(md) {
+    height: 37px;
+  }
+}
+
+.vd-nav-primary {
+  border-bottom: 1px dotted $vd-primary-light;
+  margin: 0 auto;
+
+  .vd-domain-item__link {
+    font-family: $font-family-sans-serif;
+
+    &.h1,
+    &.h2,
+    &.h3,
+    &.h4,
+    &.h5,
+    &.h6 {
+      color: $vd-primary;
+    }
+
+    &:visited:not(.btn) {
+      color: $vd-primary;
+    }
+  }
+}
+
+.vd-nav-primary__menu-container {
+  @include vd-pattern-dotted($pattern-dotted-green);
+
+  padding-top: $spacer;
+}
+
+/**
+ * Set the background to white to remove the border with dotted background
+ */
+.vd-nav-primary__menu-bg-md {
+  @include media-breakpoint-up(sm) {
+    background: $white;
+  }
+}
+
+/**
+ * Add a dotted border background on mobile
+ */
+.vd-nav-primary__menu-bg-sm {
+  @include media-breakpoint-down(sm) {
+    background: $white;
+    margin-left: - math.div($spacer, 2);
+    margin-right: - math.div($spacer, 2);
+    padding-left: math.div($spacer, 2);
+    padding-right: math.div($spacer, 2);
+  }
+}

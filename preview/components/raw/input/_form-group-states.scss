@@ -1,0 +1,27 @@
+// Generated from @dsivd/foehn/src/assets/styles/_molecules.form-group-states.scss
+// by scripts/import-foehn-scss.js. Do not edit: change Foehn instead.
+
+.vd-form-group-danger {
+  border-left: 5px $vd-danger solid;
+  padding-left: $spacer;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-text {
+  display: block;
+}
+
+input[type="file"] {
+  display: block;
+}
+
+label {
+  margin-bottom: 0.5rem;
+}
+
+legend {
+  font-size: 1.5rem;
+}

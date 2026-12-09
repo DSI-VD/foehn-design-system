@@ -1,0 +1,70 @@
+// Generated from @dsivd/foehn/src/assets/styles/_molecules.button-tiles.scss
+// by scripts/import-foehn-scss.js. Do not edit: change Foehn instead.
+
+@use "sass:math";
+
+/**
+ * Button tiles
+ *
+ * 1. Remove list styles
+ * 2. Make button the same height if there's is a lot of text in one of them.
+ * 3. Max width of an element is 33% on desktop.
+ */
+.vd-btn-tiles {
+  display: flex;
+  flex-flow: column wrap;
+  list-style: none; /* [1] */
+  padding-left: 0; /* [1] */
+
+  @include media-breakpoint-up(sm) {
+    flex-direction: row;
+    margin-left: - math.div($spacer, 2);
+    margin-right: - math.div($spacer, 2);
+  }
+
+  &__item {
+    align-self: stretch; /* [2] */
+    flex: 1;
+    margin-bottom: $spacer;
+
+    @include media-breakpoint-up(sm) {
+      flex: 1 0 30%; /* [3] */
+      margin-left: math.div($spacer, 2);
+      margin-right: math.div($spacer, 2);
+      max-width: calc(33% - #{$spacer}); /* [3] */
+    }
+  }
+
+  &__link {
+    box-shadow: 2px 2px 0 0 $black;
+    color: $black;
+    display: block;
+    font-weight: $btn-font-weight;
+    height: 100%; /* [2] */
+    padding: math.div($spacer, 2);
+    text-decoration: none;
+    text-transform: uppercase;
+
+    @include transition($btn-transition);
+    @include vd-pattern-dotted($pattern-dotted-green);
+
+    &:hover {
+      background-color: rgba($vd-primary, 0.15);
+      text-decoration: none;
+    }
+
+    &:focus {
+      @include box-shadow($input-btn-focus-box-shadow);
+    }
+
+    &:active {
+      box-shadow: 0 0 0 0 $black;
+      left: 2px;
+      top: 2px;
+    }
+
+    &:visited {
+      color: currentcolor !important;
+    }
+  }
+}

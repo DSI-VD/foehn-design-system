@@ -1,0 +1,20 @@
+// Generated from @dsivd/foehn/src/assets/styles/_organisms.teaser-list.scss
+// by scripts/import-foehn-scss.js. Do not edit: change Foehn instead.
+
+/**
+ * A list that add some background on odd elements
+ */
+
+.vd-teaser-list-striped {
+  margin-bottom: $spacer;
+
+  .vd-teaser-list-striped-item:nth-of-type(odd) {
+    background-color: $vd-neutral-lighter;
+    border-bottom: 1px solid $vd-neutral-lighter;
+
+    @media print {
+      background: none !important;
+      border-bottom: none !important;
+    }
+  }
+}

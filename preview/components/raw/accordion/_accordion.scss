@@ -1,0 +1,39 @@
+// Generated from @dsivd/foehn/src/assets/styles/_molecules.accordion.scss
+// by scripts/import-foehn-scss.js. Do not edit: change Foehn instead.
+
+.accordion-button {
+  cursor: pointer;
+  padding-right: 7em;
+
+  &:after {
+    position: absolute;
+    right: 1.3em;
+    top: 1.2rem;
+  }
+
+  &:before {
+    content: 'Ouvrir';
+    float: right;
+    position: absolute;
+    right: 3em;
+  }
+
+  &:not(.collapsed):before {
+    content: 'Fermer';
+  }
+}
+
+.accordion-button-subheader {
+  &:after {
+    top: 2.1rem;
+  }
+
+  &:before {
+    top: 1.9rem;
+  }
+}
+
+.accordion-standalone .accordion-item:not(:first-of-type) {
+  border: var(--bs-accordion-border-width) solid
+  var(--bs-accordion-border-color);
+}

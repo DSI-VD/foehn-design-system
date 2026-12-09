@@ -1,0 +1,18 @@
+// Generated from @dsivd/foehn/src/assets/styles/_molecules.list-icon.scss
+// by scripts/import-foehn-scss.js. Do not edit: change Foehn instead.
+
+@use 'sass:math';
+
+.vd-list-icons {
+  @include list-unstyled;
+
+  .fa {
+    margin-right: (math.div($spacer, 2));
+    text-align: center;
+    width: 1em;
+  }
+
+  li {
+    margin-bottom: 0;
+  }
+}

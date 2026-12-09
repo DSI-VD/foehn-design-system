@@ -1,0 +1,17 @@
+// Generated from @dsivd/foehn/src/assets/styles/_atoms.image.scss
+// by scripts/import-foehn-scss.js. Do not edit: change Foehn instead.
+
+/**
+ * Image
+ *
+ * 1. Do not print full size images
+ */
+@media print {
+  img {
+    max-width: 500px !important; /* [1] */
+  }
+}
+
+.img-desaturate {
+  filter: grayscale(100%);
+}

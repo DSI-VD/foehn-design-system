@@ -1,0 +1,12 @@
+// Generated from @dsivd/foehn/src/assets/styles/_molecules.checkbox.scss
+// by scripts/import-foehn-scss.js. Do not edit: change Foehn instead.
+
+/**
+ * Add a focus style on checkbox
+ *
+ * The same style apply for radio buttons
+ */
+
+.form-check-input:focus {
+  @include vd-focus;
+}

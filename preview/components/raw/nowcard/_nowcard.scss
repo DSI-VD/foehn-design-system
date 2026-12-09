@@ -1,0 +1,24 @@
+// Generated from @dsivd/foehn/src/assets/styles/_molecules.nowcard.scss
+// by scripts/import-foehn-scss.js. Do not edit: change Foehn instead.
+
+.vd-nowcard {
+  .item {
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    padding: 1em;
+  }
+
+  a {
+    text-decoration: none;
+
+    &:hover,
+    &:active {
+      text-decoration: underline;
+    }
+
+    &:focus {
+      background: none;
+      outline: none;
+    }
+  }
+}

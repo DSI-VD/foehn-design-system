@@ -1,0 +1,82 @@
+// Generated from @dsivd/foehn/src/assets/styles/_atoms.link.scss
+// by scripts/import-foehn-scss.js. Do not edit: change Foehn instead.
+
+/**
+ * Links
+ *
+ * 1. Links with a heading class should be the default color
+ * 2. Focus style
+ * 3. Visited style
+ */
+a {
+  text-decoration-skip-ink: auto;
+
+  &.h1,
+  &.h2,
+  &.h3,
+  &.h4,
+  &.h5,
+  &.h6 {
+    color: currentcolor; /* [1] */
+  }
+
+  &:focus {
+    @include vd-focus; /* [2] */
+  }
+
+  &:visited:not(.btn) {
+    color: $vd-visited; /* [3] */
+  }
+
+  &[rel^="category"]:before {
+    content: "#";
+  }
+
+  @media print {
+    color: $black !important;
+  }
+}
+
+/**
+ * Style the links that are inside a paragraph
+ *
+ * 1. Break long url
+ * 2. Write the url after the link
+ */
+@media print {
+  p a {
+    overflow-wrap: break-word; /* [1] */
+
+    &:before,
+    &:after {
+      color: $gray-500;
+      font-size: 80%;
+    }
+
+    &:before {
+      content: "["; /* [2] */
+    }
+
+    &:after {
+      content: "]("attr(href) ")"; /* [2] */
+    }
+  }
+}
+
+// fix Firefox focus bug
+.list-unstyled li a > .h3 {
+  line-height: normal;
+}
+
+.arrow-right {
+  display: inline-block;
+  position: relative;
+
+  &:after {
+    content: "\f061";
+    font: var(--fa-font-solid);
+    position: absolute;
+    right: 0;
+    top: 0.3rem;
+  }
+}

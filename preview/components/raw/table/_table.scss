@@ -1,0 +1,19 @@
+// Generated from @dsivd/foehn/src/assets/styles/_atoms.table.scss
+// by scripts/import-foehn-scss.js. Do not edit: change Foehn instead.
+
+.table {
+  caption {
+    caption-side: top;
+  }
+
+  td, th {
+    border-top: 1px solid $vd-neutral-lighter;
+    padding: 0.75rem;
+  }
+
+  thead th {
+    border-bottom: 2px solid $vd-neutral-lighter;
+    vertical-align: bottom;
+  }
+
+}
